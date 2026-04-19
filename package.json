@@ -1,0 +1,23 @@
+{
+  "name": "praktikum6-hono-ridnovel",
+  "version": "1.0.0",
+  "description": "Praktikum 6 - Autentikasi & Autorisasi dengan Hono (RidNovel)",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "dependencies": {
+    "@hono/node-server": "^1.19.14",
+    "@hono/oauth-providers": "^0.7.0",
+    "bcryptjs": "^2.4.3",
+    "dotenv": "^16.6.1",
+    "hono": "^4.12.14",
+    "jsonwebtoken": "^9.0.3",
+    "mysql2": "^3.22.1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
